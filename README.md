@@ -30,6 +30,8 @@ sede del sitio web del proyecto.
 | T≡M Theory — Abductive Consequences of the Tempo Unification (Companion Paper) | v1.1 | Jul 2026 | [10.5281/zenodo.21208371](https://doi.org/10.5281/zenodo.21208371) | [EN](papers/companion/companion-v1.1-en.pdf) · [ES](papers/companion/companion-v1.1-es.pdf) |
 | T≡M Theory — Time Is Motion: Cosmological Expansion as the Root Tick | v2.2 | Sep 2026 | [10.5281/zenodo.22901969](https://doi.org/10.5281/zenodo.22901969) | [EN](papers/tem/tem-v2.2-en.pdf) · [ES](papers/tem/tem-v2.2-es.pdf) |
 | T≡M Theory — Abductive Consequences of the Tempo Unification (Companion Paper) | v1.2 | Sep 2026 | [10.5281/zenodo.22923299](https://doi.org/10.5281/zenodo.22923299) | [EN](papers/companion/companion-v1.2-en.pdf) · [ES](papers/companion/companion-v1.2-es.pdf) |
+| T≡M Theory — Time Is Motion: Cosmological Expansion as the Root Tick | v2.3 | Dec 2026 | [10.5281/zenodo.24725225](https://doi.org/10.5281/zenodo.24725225) | [EN](papers/tem/tem-v2.3-en.pdf) · [ES](papers/tem/tem-v2.3-es.pdf) |
+| T≡M Theory — Abductive Consequences of the Tempo Unification (Companion Paper) | v1.3 | Dec 2026 | [10.5281/zenodo.24725936](https://doi.org/10.5281/zenodo.24725936) | [EN](papers/companion/companion-v1.3-en.pdf) · [ES](papers/companion/companion-v1.3-es.pdf) |
 | Tempo Symbol Identity — T≡M Theory — Time Is Motion (pack de diseño del símbolo) | v1.0 | Nov 2025 | [10.5281/zenodo.17545235](https://doi.org/10.5281/zenodo.17545235) | — |
 
 ## Línea de tiempo
@@ -40,6 +42,7 @@ sede del sitio web del proyecto.
 2026 · v2.0 → v2.1: del residuo constante al drift diferencial (ε_R)
 2026 · Companion Paper: consecuencias abductivas
 2026 · v2.1 → v2.2: el cierre como condición del tiempo propio (T≡M-4)
+2026 · v2.2 → v2.3: la unidad del Tempo (T≡M-5)
   …  · Trabajo futuro
 ```
 
@@ -59,7 +62,7 @@ EN/ES, con la animación T≡M en canvas (sin dependencias, 15KB).
 ## Cita sugerida / Suggested citation
 
 > Moreira, M. (2026). *T≡M Theory — Time Is Motion: Cosmological Expansion as the
-> Root Tick* (v2.2). Zenodo. https://doi.org/10.5281/zenodo.22901969
+> Root Tick* (v2.3). Zenodo. https://doi.org/10.5281/zenodo.24725225
 
 ## Licencias
 
